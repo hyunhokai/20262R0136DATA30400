@@ -1,0 +1,606 @@
+{
+  "rescued_by_ltr_era": [
+    {
+      "val_idx": 1683,
+      "query_id": "TR03588",
+      "category_path": "Kitchen & Dining > Bakeware > Cake Pans > Springform",
+      "gold_item_id": "I01381",
+      "gold_title": "Range Kleen Taste of Home® 9-inch Non-Stick Metal Springform Baking Pan",
+      "gold_store": "Range Kleen",
+      "gold_features": "9-inch inner dimension; 9.375-inches outer dimension including edges Taste of Home Test Kitchen Approved. Ash Gray Color. Suitable for all baking temperatures (not suitable for broiler). Suitable for dishwasher (hand-was",
+      "ranks": {
+        "v5": 34,
+        "v6_linear": 2,
+        "v7_ltr_era": 2,
+        "v7_meta": 2,
+        "v7_bp": 2
+      },
+      "top5_final": [
+        {
+          "rank": 1,
+          "id": "I25877",
+          "title": "RAYNAG Cheesecake Springform Pan 8-Inch Non-stick Removable Bottom Baking Pan Mold for Instant Pot",
+          "store": "RAYNAG"
+        },
+        {
+          "rank": 2,
+          "id": "I01381",
+          "title": "Range Kleen Taste of Home® 9-inch Non-Stick Metal Springform Baking Pan",
+          "store": "Range Kleen"
+        },
+        {
+          "rank": 3,
+          "id": "I11744",
+          "title": "7 Inch Springform Pan, Wetexchi Non-stick Cheesecake Pan with Removable Bottom / Leakproof Cake Pan for Instan",
+          "store": "Wetexchi"
+        },
+        {
+          "rank": 4,
+          "id": "I17749",
+          "title": "AYUBOOM Square Springform Pan, Non-Stick Springform Cheesecake Pan, Rectangular Springform Pan, Removable Bott",
+          "store": "AYUBOOM"
+        },
+        {
+          "rank": 5,
+          "id": "I36884",
+          "title": "GEEKHOM Springform Pan with Removable Bottom, Nonstick & Leakproof Cheesecake Pan for Pie, Cake Molds for Baki",
+          "store": "GEEKHOM"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5.0,
+          "helpful": 3,
+          "verified": true,
+          "ts": 1570216791489,
+          "text": "Every Serious Baker Needs One This pan is fabulous!<br />Works as described.<br />Sturdy and easy to clean."
+        },
+        {
+          "rating": 5.0,
+          "helpful": 2,
+          "verified": true,
+          "ts": 1599535263144,
+          "text": "Springform I have used this brand before and love it. Recommend using a sponge with gentle scrub size. I always hand washed."
+        },
+        {
+          "rating": 2.0,
+          "helpful": 1,
+          "verified": true,
+          "ts": 1619539471559,
+          "text": "Disliked Used once. Cake turned out amazing. Easy release. Washed it and now it doesn’t close correctly. When you hold it up to the light you can see gaps. It’s obvious that the next batter would leak"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 0,
+          "verified": true,
+          "ts": 1601211035184,
+          "text": "Works extremely well and is easy to remove the crust when cutting the cheesecake. The texture on the bottom of this pan is the best at allowing the crust to come free. Of course it needs to be sprayed"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 2,
+          "verified": true,
+          "ts": 1572564197939,
+          "text": "Makes great cheesecake I love my cheese cake pan perfect size"
+        }
+      ]
+    },
+    {
+      "val_idx": 1418,
+      "query_id": "TR17478",
+      "category_path": "Kitchen & Dining > Small Appliances > Electric Utensils > Electric Slicers",
+      "gold_item_id": "I01787",
+      "gold_title": "GEFU Cubico Cube & Onion Slicer",
+      "gold_store": "GEFU",
+      "gold_features": "Manual drive, lid for collecting, high-grade stainless steel/plastic",
+      "ranks": {
+        "v5": 23,
+        "v6_linear": 5,
+        "v7_ltr_era": 3,
+        "v7_meta": 1,
+        "v7_bp": 1
+      },
+      "top5_final": [
+        {
+          "rank": 1,
+          "id": "I01787",
+          "title": "GEFU Cubico Cube & Onion Slicer",
+          "store": "GEFU"
+        },
+        {
+          "rank": 2,
+          "id": "I19419",
+          "title": "Progressive International Onion Chopper (Discontinued by Manufacturer)",
+          "store": "Progressive International"
+        },
+        {
+          "rank": 3,
+          "id": "I33283",
+          "title": "Ronco Veg-O-Matic Food Chopper",
+          "store": "BUNN"
+        },
+        {
+          "rank": 4,
+          "id": "I35120",
+          "title": "Wooden Cabbage Shredder for Coleslaw (11.8x5.1 in) - Cabbage Grater for Coleslaw - Cabbage Shredder for Sauerk",
+          "store": "SHSH trade group"
+        },
+        {
+          "rank": 5,
+          "id": "I16944",
+          "title": "Onion Chopper Manual Food Processor for Onions, Garlic, Vegetables, with Hand Pull String, 4 Cup",
+          "store": "Vihoom"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5.0,
+          "helpful": 2,
+          "verified": false,
+          "ts": 1419636815000,
+          "text": "Talk about a fantastic product that's completely miss-titled Talk about a fantastic product that's completely miss-titled. It is the best device for shredding a head of cabbage to cole slaw - it saves"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 7,
+          "verified": true,
+          "ts": 1356916947000,
+          "text": "Great when preparing sauces This is a replacement for me. I have had one for years and love it. The vegetables blend up well in sauces so children do not even know they are there. Easy, quick to clean"
+        },
+        {
+          "rating": 2.0,
+          "helpful": 13,
+          "verified": true,
+          "ts": 1353184328000,
+          "text": "Nut chopper I wanted this for peppers and onions, tomatoes but they are too wet but this is a great chopper for pecans and walnuts for baking"
+        },
+        {
+          "rating": 4.0,
+          "helpful": 10,
+          "verified": true,
+          "ts": 1366887523000,
+          "text": "small Nice product easy to use just a little small for the price. You have to cut up the vegetables into small pieces for it to work."
+        },
+        {
+          "rating": 3.0,
+          "helpful": 6,
+          "verified": true,
+          "ts": 1428383363000,
+          "text": "Great idea for a device, with several important possible features overlooked. I bought this cuber to make salsa and it has so far cut even pieces exactly the size needed in salsa. The only complaints "
+        }
+      ]
+    }
+  ],
+  "rescued_by_meta": [
+    {
+      "val_idx": 1553,
+      "query_id": "TR03527",
+      "category_path": "Kitchen & Dining > Storage & Organization > Racks & Holders > Under-Sink Organizers",
+      "gold_item_id": "I18971",
+      "gold_title": "JUJEKWK Under Sink Organizers and Storage，2-Tier Bathroom Organizer, Kitchen Organizer (L Shaped 2 Pack)",
+      "gold_store": "JUJEKWK",
+      "gold_features": "【L Shaped Design】L-shaped design with narrow top and wide bottom, maximizing storage space of the sink. 【Sliding Storage Drawer】The bottom drawer can be pulled out for easy to put in and out items. 【Easy to assemble】No n",
+      "ranks": {
+        "v5": 50,
+        "v6_linear": 49,
+        "v7_ltr_era": 44,
+        "v7_meta": 3,
+        "v7_bp": 3
+      },
+      "top5_final": [
+        {
+          "rank": 1,
+          "id": "I48082",
+          "title": "2 Pack Under Sink Organizer,2 Tier Under Sink Organizer And Storage For Kitchen Bathroom,Under Sink Cabinet Or",
+          "store": "XIBALAGA"
+        },
+        {
+          "rank": 2,
+          "id": "I06084",
+          "title": "IRONBOX Under Sink Organizer, 2 Pack Pull Out Cabinet Organizer 2-Tier Slide Out Sliding Shelf Under Cabinet S",
+          "store": "IRONBOX"
+        },
+        {
+          "rank": 3,
+          "id": "I18971",
+          "title": "JUJEKWK Under Sink Organizers and Storage，2-Tier Bathroom Organizer, Kitchen Organizer (L Shaped 2 Pack)",
+          "store": "JUJEKWK"
+        },
+        {
+          "rank": 4,
+          "id": "I23437",
+          "title": "Under Sink Organizers And Storage,ship from US 2-Layer Expandable Under Sink Organizer With Adjustable Lenth A",
+          "store": "SURGICAL ONLINE"
+        },
+        {
+          "rank": 5,
+          "id": "I33854",
+          "title": "Yancorp 2-Tier Under Sink Shelf Expandable Organizer Rack Under Sink Organizers and Storage Adjustable Shelf O",
+          "store": "Yancorp"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4.0,
+          "helpful": 0,
+          "verified": false,
+          "ts": 1671488724358,
+          "text": "Lord the Assembly These though easy to assemble and install are great with three of them, there is SO much assembly required. great little basic organization shelf for under cabinet items that you may"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 0,
+          "verified": false,
+          "ts": 1671823618575,
+          "text": "Good solid and sturdy design that helps to store and organize- anything. Very easy assembly and after putting the steel rods in, this shelf set becomes strong and sturdy. The shelves are strong even w"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 0,
+          "verified": false,
+          "ts": 1673403995117,
+          "text": "Under the sink is immediately a LOT less messy! It took very little time to assemble these organizer shelves, and they brought a dramatic improvement to the mess under the sink. They really shine for "
+        },
+        {
+          "rating": 4.0,
+          "helpful": 1,
+          "verified": false,
+          "ts": 1673029388425,
+          "text": "Sturdy and Handy Little Shelves Easy to assemble, but I kept putting the top shelf on wrong! HAHA! A little sticker that reads, \"This side up,\" or something might be helpful. I really like that the do"
+        },
+        {
+          "rating": 4.0,
+          "helpful": 1,
+          "verified": false,
+          "ts": 1671567698616,
+          "text": "Assembly is easy. These under-sink organizers are easy to assemble. You do need to apply pressure to the top once you get the rods placed to get them to stay together. Otherwise, if you grab them by t"
+        }
+      ]
+    },
+    {
+      "val_idx": 241,
+      "query_id": "TR02309",
+      "category_path": "Bath > Bathroom Accessories > Shower Curtains, Hooks & Liners > Shower Curtain Sets",
+      "gold_item_id": "I03168",
+      "gold_title": "DS BATH Silhouette Cream Flower Fabric Leaves Plants Tan Printed Waterproof Ivory Shower Curtain,Beige Floral Brown Bathroom Curtains,72\" W ",
+      "gold_store": "DS BATH",
+      "gold_features": "Polyester fabric,printed.machine wash. Top of the shower curtain is 12 grommets. It's 72\"x72\" size shower curtain to fit standard tubs and bathroom. Package include:1 pc shower curtain.bottom of the sc is sewn into a str",
+      "ranks": {
+        "v5": 44,
+        "v6_linear": 48,
+        "v7_ltr_era": 31,
+        "v7_meta": 2,
+        "v7_bp": 2
+      },
+      "top5_final": [
+        {
+          "rank": 1,
+          "id": "I01401",
+          "title": "Sfoothome 72 Inch Wide x 78 Inch Long Hotel Fabric Shower Curtain Pure White",
+          "store": "Sfoothome"
+        },
+        {
+          "rank": 2,
+          "id": "I03168",
+          "title": "DS BATH Silhouette Cream Flower Fabric Leaves Plants Tan Printed Waterproof Ivory Shower Curtain,Beige Floral ",
+          "store": "DS BATH"
+        },
+        {
+          "rank": 3,
+          "id": "I23390",
+          "title": "S·Lattye Extra Long Fabric Shower Curtain or Liner Set for Bathroom Washable Waterproof Cloth Polyester (Best ",
+          "store": "S·Lattye"
+        },
+        {
+          "rank": 4,
+          "id": "I41984",
+          "title": "Barossa Design Extra Long Fabric Waffle Weave Shower Curtain 84 inch Height, Hotel Luxury Spa, 230 GSM Heavy D",
+          "store": "Barossa Design"
+        },
+        {
+          "rank": 5,
+          "id": "I28478",
+          "title": "LinenZone Extra Long Lace Shower Curtains with Elegant Leaf Design. Large 72 x 84 Size. Rustic Shower Curtain ",
+          "store": "LinenZone"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4.0,
+          "helpful": 5,
+          "verified": true,
+          "ts": 1545778506100,
+          "text": "Very pretty, but need to iron it I really needed a 78\" long curtain and this one fit the bill. It was really hard to find an extra long curtain that wasn't plain white. The curtain is very pretty, I l"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 10,
+          "verified": true,
+          "ts": 1545966443587,
+          "text": "Very pretty. It goes really well in my bathroom, the colors are perfect, I only wish I had bought a larger size, but I like it so much that I'm keeping it for the guest bathroom and buying another 72 "
+        },
+        {
+          "rating": 5.0,
+          "helpful": 10,
+          "verified": true,
+          "ts": 1551436554240,
+          "text": "Weighted at the bottom and sturdy fabric I love the design, the color, the sturdy fabric and the fact the curtain is weighted at the bottom. I use it in a shower stall so the weight at the bottom is i"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 10,
+          "verified": true,
+          "ts": 1557931316559,
+          "text": "Luv it Luv luv it. It’s the simple clean look I’ve been shopping for. Nice and neutral"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 10,
+          "verified": true,
+          "ts": 1567127980585,
+          "text": "Great quality. This looks better in person and the quality of the fabric is great."
+        }
+      ]
+    }
+  ],
+  "rescued_by_bp": [],
+  "failures_in_top50": [
+    {
+      "val_idx": 1831,
+      "query_id": "TR19605",
+      "category_path": "Furniture > Bedroom Furniture > Mattresses & Box Springs > Waterbed Mattresses",
+      "gold_item_id": "I08200",
+      "gold_title": "Super Single 48 x 84 12 Mil Hardside Waterbed Safety Liner with a Premium Clear Bottle of 4oz Water Bed Conditoner",
+      "gold_store": "Pro Max, Premium Line",
+      "gold_features": "Super Single 12 mil Heavy Duty Pro Max Waterbed Safety Liner We have excellent feed back on this liner. Black Heater Compatible Bottom with strong corners. This liner is a big improvement compared to the basic liners. Su",
+      "ranks": {
+        "v5": 7,
+        "v6_linear": 11,
+        "v7_ltr_era": 21,
+        "v7_meta": 48,
+        "v7_bp": 48
+      },
+      "top5_final": [
+        {
+          "rank": 1,
+          "id": "I06420",
+          "title": "Premium Stand Up Liner Black for Hardside Waterbed Mattress",
+          "store": "INNOMAX"
+        },
+        {
+          "rank": 2,
+          "id": "I35756",
+          "title": "Free Flow WATERBED Mattress/Liner/Fill Drain/Conditioner KIT (California King 72x84 1FFS1)",
+          "store": "#N/A"
+        },
+        {
+          "rank": 3,
+          "id": "I41292",
+          "title": "Strobel Organic Waterbed Stand Up Liner King",
+          "store": "Strobel Organic"
+        },
+        {
+          "rank": 4,
+          "id": "I42084",
+          "title": "Strobel Organic Waterbed Stand Up Liner Queen",
+          "store": "Strobel Organic"
+        },
+        {
+          "rank": 5,
+          "id": "I11104",
+          "title": "Premium Liner for Softside Deep Fill Waterbed King",
+          "store": "Innomax Waterbed Liner"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 5.0,
+          "helpful": 0,
+          "verified": true,
+          "ts": 1633723385575,
+          "text": "Best liner I've ever seen Excellent quality and thickness. Very happy with it."
+        },
+        {
+          "rating": 5.0,
+          "helpful": 0,
+          "verified": true,
+          "ts": 1609891851515,
+          "text": "Great price and shipped quickly. Quality is excellent"
+        },
+        {
+          "rating": 4.0,
+          "helpful": 0,
+          "verified": true,
+          "ts": 1392522026000,
+          "text": "Good waterbed mattress This seems to be heavier weight than my old one and made better. I had to be sure it was aired out in another room only because I am sensitive to most smells and was concerned a"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 1,
+          "verified": true,
+          "ts": 1438358953000,
+          "text": "Five Stars the liner stood up very well,plus i got water conditioner for free."
+        },
+        {
+          "rating": 5.0,
+          "helpful": 2,
+          "verified": true,
+          "ts": 1373940164000,
+          "text": "Great so far Purchased several months ago, plastic smell as described, didn't last long.<br />Has been great so far. I would purchase again if needed.<br /><br />Update... the smell did not last long."
+        }
+      ]
+    },
+    {
+      "val_idx": 633,
+      "query_id": "TR01403",
+      "category_path": "Kitchen & Dining > Kitchen Utensils & Gadgets > Salt & Pepper > Salt Mills",
+      "gold_item_id": "I02118",
+      "gold_title": "COLE & MASON Keswick Wood Salt Grinder - Wooden Mill Includes Gourmet Precision Mechanism and Premium Sea Salt",
+      "gold_store": "Cole & Mason",
+      "gold_features": "High-quality clear acrylic and wood construction with stainless-steel accents New and improved durable top design allows you to easily turn and fill the grinder Conveniently select between 3 precise grinding levels for f",
+      "ranks": {
+        "v5": 33,
+        "v6_linear": 22,
+        "v7_ltr_era": 16,
+        "v7_meta": 43,
+        "v7_bp": 43
+      },
+      "top5_final": [
+        {
+          "rank": 1,
+          "id": "I41412",
+          "title": "COLE & MASON Oxford Wood Salt Grinder - Adjustable Wooden Mill, Black",
+          "store": "Cole & Mason"
+        },
+        {
+          "rank": 2,
+          "id": "I23852",
+          "title": "Miller & Max Wooden Salt and Pepper Grinder Set Whole Piece Acacia Wood Mills, 8 inches Adjustable",
+          "store": "Miller & Max"
+        },
+        {
+          "rank": 3,
+          "id": "I36554",
+          "title": "Zassenhaus - M023237 Zassenhaus Frankfurt Pepper Grinder Mill, 7-Inch, Bamboo",
+          "store": "Zassenhaus"
+        },
+        {
+          "rank": 4,
+          "id": "I30381",
+          "title": "Pepper Grinder or Salt Grinder, Coarseness Adjustable Pepper Mill Grinder, with Ceramic Precision Mechanism, S",
+          "store": "Vedole"
+        },
+        {
+          "rank": 5,
+          "id": "I26916",
+          "title": "Zassenhaus Berlin Salt Grinder Mill, 7.1-Inch, Natural",
+          "store": "Zassenhaus"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 2.0,
+          "helpful": 31,
+          "verified": true,
+          "ts": 1331069774000,
+          "text": "SERIOUS design FLAW!! please read my comment and view my photo! Well there is one thing to note that seems like it will prevent a long life out of this grinder. The top wooden piece that you remove to"
+        },
+        {
+          "rating": 4.0,
+          "helpful": 0,
+          "verified": false,
+          "ts": 1508716613831,
+          "text": "Very attractive grinder, works well Because of some reviews, I did not purchase the grinder from Amazon, because I wanted to make sure I got a recently produced product. I paid a little more. If I dec"
+        },
+        {
+          "rating": 2.0,
+          "helpful": 22,
+          "verified": true,
+          "ts": 1332344957000,
+          "text": "Nice Product Everyone needs an adjustable pepper grinder. So, you may as well get a matching salt grinder. Thought the quality of this product is good it is still not as good as some of the nice Europ"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 3,
+          "verified": true,
+          "ts": 1362248200000,
+          "text": "Perfect This grinder is perfect. It's easy to fill, beautiful, fits perfectly in my cupboard and functions exactly as it should. I love the dial on the bottom for selecting the size of the grind, so s"
+        },
+        {
+          "rating": 5.0,
+          "helpful": 2,
+          "verified": false,
+          "ts": 1334627065000,
+          "text": "disregard that 2 star rating I got these to go in my formal dining room and I love them! The top comes off fairly easily, unlike some other grinders that require a screwdriver just to fill them. We ha"
+        }
+      ]
+    }
+  ],
+  "failures_missed_stage1": [
+    {
+      "val_idx": 1,
+      "query_id": "TR06573",
+      "category_path": "Kitchen & Dining > Dining & Entertaining > Dinnerware & Serveware > Teapots & Coffee Servers",
+      "gold_item_id": "I27090",
+      "gold_title": "VIVA Nicola Teapot Black- 1.18 L / 40 oz",
+      "gold_store": "Viva Scandinavia",
+      "gold_features": "TEAPOT: A generously-sized teapot featuring a Japanese-influenced curved handle for easy pouring, stainless steel mesh filter to prevent loose tea escaping and cork lid to retain heat. Unique chalk feel finish THE NICOLA",
+      "ranks": {
+        "v5": 999,
+        "v6_linear": 999,
+        "v7_ltr_era": 999,
+        "v7_meta": 999,
+        "v7_bp": 999
+      },
+      "top5_final": [
+        {
+          "rank": 1,
+          "id": "I27888",
+          "title": "Fun Express Black Cauldron Pot - Create an Enchanting Halloween Atmosphere with Our Plastic Cauldron - Pack of",
+          "store": "Fun Express"
+        },
+        {
+          "rank": 2,
+          "id": "I08589",
+          "title": "Cauldron Halloween Decor, Black Cauldron Kettle 1 Medium Size 5 ½”X 4” 2 Small Size 2 ½ ”X2 ”，Gold Coin X9 Sil",
+          "store": "BIGINIWA"
+        },
+        {
+          "rank": 3,
+          "id": "I46196",
+          "title": "Elegance Silver Mini Coffee 4 pc Set",
+          "store": "Elegance Silver"
+        },
+        {
+          "rank": 4,
+          "id": "I24597",
+          "title": "Vintage Copper Turkish Teapot Tea Kettle Pots Set for Stovetop Stove Top Decorative Party Floral Serving Cups ",
+          "store": "Vissmarta"
+        },
+        {
+          "rank": 5,
+          "id": "I17613",
+          "title": "Colorful Cotton Potholders - Set of Two 8 Inch Hot Pads - Black Pot Holders",
+          "store": "Generic"
+        }
+      ],
+      "reviews": [
+        {
+          "rating": 4.0,
+          "helpful": 0,
+          "verified": true,
+          "ts": 1625588847688,
+          "text": "Cute but small The only reason I'm giving this 4 stars is cause they're a bit small, other than that they're very cute, black matte and they look very cute."
+        },
+        {
+          "rating": 2.0,
+          "helpful": 0,
+          "verified": true,
+          "ts": 1624617449727,
+          "text": "Very small These are a whole lot smaller than I realized. If using for any kind of a get together, they would need to be refilled a couple of times probably."
+        },
+        {
+          "rating": 5.0,
+          "helpful": 0,
+          "verified": true,
+          "ts": 1687035172392,
+          "text": "Very cool This set looks really great - very modern. Great size for my household"
+        },
+        {
+          "rating": 1.0,
+          "helpful": 6,
+          "verified": true,
+          "ts": 1625515072672,
+          "text": "Always Falls Apart I thought this was beautiful, and it was for a week or two, but then all of the sudden the bottom of the pot just completely fell off as I was rinsing it out. I exchanged that for t"
+        },
+        {
+          "rating": 4.0,
+          "helpful": 0,
+          "verified": true,
+          "ts": 1624139164822,
+          "text": "Small but nice I except little larger and less mate, but still are cute"
+        }
+      ]
+    }
+  ]
+}

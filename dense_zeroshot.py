@@ -16,7 +16,7 @@ np.random.seed(SEED)
 torch.manual_seed(SEED)
 torch.cuda.manual_seed_all(SEED)
 
-BASE = Path("/home/ec2-user/SageMaker/project")
+BASE = Path(__file__).resolve().parent
 DATA_DIR = BASE / "data"
 SUB_DIR = BASE / "submissions"
 SUB_DIR.mkdir(parents=True, exist_ok=True)
